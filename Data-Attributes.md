@@ -15,8 +15,8 @@ Mock Example:
 [{
   key: 'Random Name',
   values: [
-    { x: [x], y: [value], symbol: 'cross' },
-    { x: [x], y: [value], symbol: 'cross' }
+    { x: [x], y: [value], shape: 'cross' },
+    { x: [x], y: [value], shape: 'cross' }
   ]
 }]
 ```
