@@ -8,10 +8,6 @@ More examples can be found at:  https://nvd3-community.github.io/nvd3/
 
 For auto-generated documentation, see https://nvd3-community.github.io/nvd3/examples/documentation.html
 
+These are old, need to rewrite them: 
 * [[Getting Started]]
 * [[Your First nvd3 Chart!|Sample chart (your first nvd3 chart!)]]
-
-##Reference
-
-* [[API Documentation]]
-* [[Models]]
