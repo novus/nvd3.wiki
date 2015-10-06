@@ -1,0 +1,1 @@
+Many charts have special attributes you can add into your data to affect the chart, this page documents those items. 
