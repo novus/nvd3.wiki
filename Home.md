@@ -4,6 +4,10 @@
 
 See [nvd3.org](http://nvd3.org) for graphical examples of the charts. 
 
+More examples can be found at:  https://nvd3-community.github.io/nvd3/
+
+For auto-generated documentation, see https://nvd3-community.github.io/nvd3/examples/documentation.html
+
 * [[Getting Started]]
 * [[Your First nvd3 Chart!|Sample chart (your first nvd3 chart!)]]
 
