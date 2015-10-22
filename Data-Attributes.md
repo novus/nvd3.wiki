@@ -20,3 +20,22 @@ Mock Example:
   ]
 }]
 ```
+
+# Disable tooltip for specific series in a line chart
+
+By setting the ```disableTooltip``` option to ```true``` on the series object passed to nvd3, you can now disable tooltips for a specific series in LineChart and LineWithFocus chart.
+
+```
+//Old data object example
+{
+    key: "series1",
+    values: []
+}
+
+//New data object example
+{
+    key: "series1",
+    values: [],
+    disableTooltip: true
+}
+```
