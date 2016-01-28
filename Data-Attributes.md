@@ -39,3 +39,15 @@ By setting the ```disableTooltip``` option to ```true``` on the series object pa
     disableTooltip: true
 }
 ```
+
+# Don't stack a particular bars in multiBarChart
+
+Add "nonStackable" to the series with a value of true, then when you set it to stacked, those bars should remain unstacked. 
+
+# Set a series to start off as disabled
+
+Add "disabled" to the series, and it will start off not showing that series, with it unselected in the legend. 
+
+# Set a series to use a specific color
+
+By default nvd3 will use a d3 color set randomly setting colors to each series of data, but you can manually specify this per series by adding a "color" attribute to the series which consists of the hex color value such as '#FF0000'
