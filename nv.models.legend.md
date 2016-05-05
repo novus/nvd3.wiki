@@ -29,6 +29,15 @@ Assumes data of the form:
 
 ## Events
 
+Attach listener using
+
+```
+chart.legend.dispatch.on('legendClick', function(series, index) {
+  // series properties are color, disabled, key, seriesIndex, values
+  // index === series.seriesIndex
+});
+```
+
 ### legendClick
 ### legendDblclick
 ### legendMouseover
