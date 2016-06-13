@@ -52,3 +52,17 @@ Add "disabled" to the series, and it will start off not showing that series, wit
 # Set a series to use a specific color
 
 By default nvd3 will use a d3 color set randomly setting colors to each series of data, but you can manually specify this per series by adding a "color" attribute to the series which consists of the hex color value such as '#FF0000'
+
+# Set the width of a line
+
+By default, nvd3 sets the `stroke-width` attribute of a line to 1.5; you can customize each individual line width by specifying `strokeWidth` attribute in the chart data:
+```javascript
+[{
+  key: 'Key',
+  strokeWidth: 3.5,
+  values: [
+    { x: [x], y: [value] },
+    { x: [x], y: [value] }
+  ]
+}]
+```
